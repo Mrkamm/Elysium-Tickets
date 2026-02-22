@@ -1,0 +1,21 @@
+{
+  "name": "elysium-tickets",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "html5-qrcode": "^2.3.8",
+    "libphonenumber-js": "^1.10.60",
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-qr-code": "^2.0.18",
+    "twilio": "^4.20.0",
+    "zod": "^3.22.4"
+  }
+}
